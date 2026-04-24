@@ -15,6 +15,6 @@ Welcome to my GitHub profile.
 
 ## Support
 
-If you like what I do, you can offer me a coffee (or a cactus):
+If you like what I do, you can help me grow:
 
-[![Buy me a cactus](https://img.shields.io/badge/Buy%20me%20a%20cactus-57A128?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/sashabusinaro)
+[![Water this cactus](https://img.shields.io/badge/Water%20this%20cactus-57A128?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/sashabusinaro)
